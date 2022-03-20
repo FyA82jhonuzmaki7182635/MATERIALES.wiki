@@ -1,8 +1,12 @@
 Grado 8.2
 Integrantes del equipo:
+
 Jhon esteban garcia florez
+
 Isaias gutierrez murillo
+
 Wbeimar alexis carvajal ospina
+
 Jhonier sneider patiño giraldo
 
 1.Las principales problemáticas ambientales en la ciudad es la contaminación de ríos,cañadas y acueductos.
