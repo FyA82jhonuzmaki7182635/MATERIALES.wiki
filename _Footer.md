@@ -26,6 +26,7 @@ Jhonier sneider patiño giraldo
 MATERIALES:
 
 *Plástico.
+
 ![image](https://user-images.githubusercontent.com/101755089/159380746-4f672385-32f0-4445-8840-908fbcaddca1.png)
 
 
