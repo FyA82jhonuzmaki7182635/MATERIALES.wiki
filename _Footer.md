@@ -16,6 +16,7 @@ Jhonier sneider patiño giraldo
 2.La situación se da en base a nuestra irresponsabilidad de nuestros desechos ya que las personas no se informan correctamente sobre la contaminación y si están correctamente informados no hacen nada para cambiarlo.
 
 3.las personas no están informadas y si lo están no actúan correctamente
+
 4.soluciones planteadas:
 
 -informar a las personas correctamente.
@@ -27,6 +28,7 @@ MATERIALES:
 *Clavos.
 *Cuerdas.
 *Palos.
+
 INTEGRANTES:
 
    
