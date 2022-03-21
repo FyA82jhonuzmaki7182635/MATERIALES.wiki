@@ -24,9 +24,13 @@ Jhonier sneider patiño giraldo
 -formular campañas de colección de basura y su reciclaje.
 
 MATERIALES:
+
 *Plástico.
+
 *Clavos.
+
 *Cuerdas.
+
 *Palos.
 
 INTEGRANTES:
