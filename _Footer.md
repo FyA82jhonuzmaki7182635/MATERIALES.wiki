@@ -34,6 +34,7 @@ MATERIALES:
 ![image](https://user-images.githubusercontent.com/101755089/159380812-f226d1cb-12f3-4805-a4ba-709b2f4dc43b.png)
 
 *Cuerdas.
+
 ![image](https://user-images.githubusercontent.com/101755089/159380886-3dd6d95c-62d0-4eb7-abe0-b3f1a5109c98.png)
 
 
