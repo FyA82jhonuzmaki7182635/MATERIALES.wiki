@@ -44,5 +44,8 @@ MATERIALES:
 ![image](https://user-images.githubusercontent.com/101755089/159380943-3f8787f1-6790-4c05-8ab1-9926993df769.png)
 
 INTEGRANTES:
-
-   
+Jhon esteban
+garcia:diseñador,materiales,herramientas,presentador
+Isaias gutierrez:ensamblador,materiales,herramienttas,presentador
+Wbeimar alexis:documentador,materiales,herramientas,presentador
+Jhonier sneider:coordinador,materiales,herramientas,presentador   
